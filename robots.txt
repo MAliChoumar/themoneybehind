@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://machoumar.github.io/themoneybehind/sitemap.xml
